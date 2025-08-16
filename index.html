@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя первая страница</title>
+    <style>
+        body {
+            background-color: lightblue;
+            text-align: center;
+        }
+        h1 {
+            color: red;
+        }
+        p {
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Моя первая страница</h1>
+    <p id="myParagraph">Привет, мир!</p>
+    <button onclick="alert('Привет!')">Нажми меня</button>
+    <br>
+    <img src="https://via.placeholder.com/300" alt="Моя картинка">
+    <p>Моя картинка</p>
+    <br>
+    <button onclick="document.getElementById('myParagraph').innerText = 'Ты нажал кнопку!';">Изменить текст</button>
+</body>
+</html>
